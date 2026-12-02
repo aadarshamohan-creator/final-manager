@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="TaskFlow Pro - a professional task manager and productivity dashboard.">
+  <title>TaskFlow Pro | Task Manager &amp; Productivity Dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="side">
+      <div class="logo"><i>⚡</i>TaskFlow</div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#home" data-nav="home">🏠 Dashboard</a>
+        <a href="#tasks" data-nav="tasks">✅ Tasks</a>
+        <a href="#analytics" data-nav="analytics">📊 Analytics</a>
+        <a href="#team" data-nav="team">👥 Team</a>
+        <a href="#settings" data-nav="settings">⚙️ Settings</a>
+      </nav>
+    </aside>
+    <main class="main"><div id="who"></div><div id="view" aria-live="polite"></div></main>
+    <nav class="bn" aria-label="Mobile navigation">
+      <a href="#home" data-nav="home">🏠<span>Home</span></a>
+      <a href="#tasks" data-nav="tasks">✅<span>Tasks</span></a>
+      <a href="#analytics" data-nav="analytics">📊<span>Stats</span></a>
+      <a href="#team" data-nav="team">👥<span>Team</span></a>
+      <a href="#settings" data-nav="settings">⚙️<span>Settings</span></a>
+    </nav>
+  </div>
+  <div id="overlay"></div>
+  <!-- Chart.js is the only library allowed by the handbook -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
